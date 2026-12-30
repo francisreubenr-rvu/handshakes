@@ -8,6 +8,10 @@ Handshakes is a network for professional introductions. You ask someone you both
 
 It's a working prototype with made-up people, so you can try every step from both sides.
 
+<p align="center">
+  <img src="docs/images/dashboard.webp" alt="The dashboard of a made-up member, with a reputation score and two introductions in progress." width="100%">
+</p>
+
 ## How an introduction works
 
 ```mermaid
