@@ -1,0 +1,17 @@
+{
+  "name": "handshakes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Handshakes — a private network for verified, opt-in professional introductions.",
+  "scripts": {
+    "install:all": "npm --prefix frontend install && npm --prefix backend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build": "npm --prefix frontend run build",
+    "start:backend": "npm --prefix backend start",
+    "test:backend": "npm --prefix backend test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

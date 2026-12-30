@@ -1,0 +1,17 @@
+{
+  "name": "handshakes-backend",
+  "version": "1.0.0",
+  "description": "Handshakes REST API — opt-in introduction network (MVP).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}
